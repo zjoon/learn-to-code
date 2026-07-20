@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LearnToCode - Complete Resource Hub for Beginners">
+    <title>LearnToCode – Your Coding Journey Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================
+    HEADER / NAVIGATION
+    ========================================== -->
+    <header class="navbar">
+        <div class="navbar__logo">
+            <span class="navbar__brand">🚀 Learn<span>ToCode</span></span>
+        </div>
+
+        <nav class="navbar__links">
+            <a href="#home" class="navbar__link">Home</a>
+            <a href="#roadmap" class="navbar__link">Roadmap</a>
+            <a href="#resources" class="navbar__link">Resources</a>
+            <a href="#hindi" class="navbar__link">🇮🇳 Hindi</a>
+            <a href="#english" class="navbar__link">🇬🇧 English</a>
+            <a href="#projects" class="navbar__link">Projects</a>
+            <a href="#tools" class="navbar__link">Tools</a>
+            <a href="#career" class="navbar__link">Career</a>
+            <a href="#blog" class="navbar__link">Blog</a>
+        </nav>
+
+        <button class="js-theme-toggle navbar__theme-btn" aria-label="Toggle dark mode">🌙</button>
+        <button class="js-hamburger-btn navbar__hamburger" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="js-mobile-nav mobile-nav">
+        <div class="js-nav-backdrop mobile-nav__backdrop"></div>
+        <nav class="mobile-nav__panel">
+            <button class="js-nav-close mobile-nav__close">✕</button>
+            <a href="#home" class="js-mobile-link mobile-nav__link">🏠 Home</a>
+            <a href="#roadmap" class="js-mobile-link mobile-nav__link">🗺️ Roadmap</a>
+            <a href="#resources" class="js-mobile-link mobile-nav__link">📚 Resources</a>
+            <a href="#hindi" class="js-mobile-link mobile-nav__link">🇮🇳 Hindi</a>
+            <a href="#english" class="js-mobile-link mobile-nav__link">🇬🇧 English</a>
+            <a href="#projects" class="js-mobile-link mobile-nav__link">💡 Projects</a>
+            <a href="#tools" class="js-mobile-link mobile-nav__link">🛠️ Tools</a>
+            <a href="#career" class="js-mobile-link mobile-nav__link">👨‍💻 Career</a>
+            <a href="#blog" class="js-mobile-link mobile-nav__link">📖 Blog</a>
+        </nav>
+    </div>
+
+    <!-- ==========================================
+    MAIN CONTENT
+    ========================================== -->
+    <main>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero" id="home">
+            <div class="hero__content">
+                <h1 class="hero__title">Start Your <span>Coding Journey</span> Today! 🚀</h1>
+                <p class="hero__description">Your complete resource hub to learn web development — free courses, project
+                    ideas, tools, and everything you need to become a developer.</p>
+                <div class="hero__buttons">
+                    <a href="#roadmap" class="hero__button hero__button--primary">🗺️ View Roadmap</a>
+                    <a href="#resources" class="hero__button hero__button--secondary">📚 Explore Resources</a>
+                </div>
+                <div class="hero__stats">
+                    <span>📚 50+ Resources</span>
+                    <span>🎥 30+ YouTube Channels</span>
+                    <span>💡 20+ Project Ideas</span>
+                    <span>👨‍💻 15+ Career Paths</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ROADMAP SECTION ===== -->
+        <section class="section" id="roadmap">
+            <div class="section__header">
+                <h2 class="section__title">🗺️ Complete Learning Roadmap</h2>
+                <p class="section__subtitle">Follow this step-by-step path to become a full-stack developer</p>
+            </div>
+
+            <div class="roadmap-container">
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">1</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">🌐 HTML Basics</h3>
+                        <p class="roadmap-step__description">Learn the structure of web pages. Start with headings,
+                            paragraphs, links, images, and forms.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">🇮🇳 CodeWithHarry</span>
+                            <span class="resource-tag">🇬🇧 freeCodeCamp</span>
+                            <span class="resource-tag">📖 MDN Docs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">2</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">🎨 CSS Styling</h3>
+                        <p class="roadmap-step__description">Style your pages with colors, layouts, Flexbox, Grid, and
+                            responsive design.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">🇮🇳 Thapa Technical</span>
+                            <span class="resource-tag">🇬🇧 Traversy Media</span>
+                            <span class="resource-tag">📖 W3Schools</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">3</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">⚡ JavaScript Basics</h3>
+                        <p class="roadmap-step__description">Add interactivity — variables, functions, events, DOM
+                            manipulation, and ES6 features.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">🇮🇳 Hitesh Choudhary</span>
+                            <span class="resource-tag">🇬🇧 Web Dev Simplified</span>
+                            <span class="resource-tag">📖 JavaScript.info</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">4</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">🛠️ Build Projects</h3>
+                        <p class="roadmap-step__description">Start with small projects — to-do list, calculator, weather
+                            app, portfolio.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">💡 See Project Ideas Below</span>
+                            <span class="resource-tag">📹 CodeWithHarry Projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">5</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">📦 Git & GitHub</h3>
+                        <p class="roadmap-step__description">Learn version control, push code to GitHub, and build your
+                            portfolio.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">🇮🇳 Apna College</span>
+                            <span class="resource-tag">📖 GitHub Guides</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-step">
+                    <div class="roadmap-step__number">6</div>
+                    <div class="roadmap-step__content">
+                        <h3 class="roadmap-step__title">🚀 Full Stack</h3>
+                        <p class="roadmap-step__description">Learn React, Node.js, databases, and build complete
+                            full-stack applications.</p>
+                        <div class="roadmap-step__resources">
+                            <span class="resource-tag">🇮🇳 CodeWithHarry Sigma</span>
+                            <span class="resource-tag">🇬🇧 The Net Ninja</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="roadmap-note">
+                <p>💡 <strong>Pro Tip:</strong> Focus on <strong>one step at a time</strong>. Build small projects after
+                    each step before moving to the next.</p>
+            </div>
+        </section>
+
+        <!-- ===== RESOURCES SECTION ===== -->
+        <section class="section section--alt" id="resources">
+            <div class="section__header">
+                <h2 class="section__title">📚 Best Learning Platforms</h2>
+                <p class="section__subtitle">Free & paid websites to learn coding</p>
+            </div>
+
+            <div class="cards">
+
+                <article class="card card--featured">
+                    <div class="card__icon">🌟</div>
+                    <h3 class="card__title">CodeWithHarry</h3>
+                    <p class="card__description">Best free Hindi web development course. Full stack job-ready curriculum
+                        with notes and projects.</p>
+                    <a href="https://www.codewithharry.com" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">🆓</div>
+                    <h3 class="card__title">freeCodeCamp</h3>
+                    <p class="card__description">Interactive coding challenges and certifications. Best for hands-on
+                        practice in English.</p>
+                    <a href="https://www.freecodecamp.org" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">📖</div>
+                    <h3 class="card__title">MDN Web Docs</h3>
+                    <p class="card__description">The official documentation for HTML, CSS, and JavaScript. Your ultimate
+                        reference guide.</p>
+                    <a href="https://developer.mozilla.org" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">🎓</div>
+                    <h3 class="card__title">W3Schools</h3>
+                    <p class="card__description">Beginner-friendly tutorials with examples and try-it-yourself editors.
+                    </p>
+                    <a href="https://www.w3schools.com" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">💻</div>
+                    <h3 class="card__title">The Odin Project</h3>
+                    <p class="card__description">Full-stack curriculum with project-based learning. Completely free and
+                        open-source.</p>
+                    <a href="https://www.theodinproject.com" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon">📱</div>
+                    <h3 class="card__title">SoloLearn</h3>
+                    <p class="card__description">Learn coding on your phone with bite-sized lessons and community
+                        challenges.</p>
+                    <a href="https://www.sololearn.com" target="_blank" class="card__link">Visit →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===== HINDI RESOURCES SECTION ===== -->
+        <section class="section" id="hindi">
+            <div class="section__header">
+                <h2 class="section__title">🇮🇳 Hindi Resources</h2>
+                <p class="section__subtitle">Learn coding in Hindi — free YouTube channels & websites</p>
+            </div>
+
+            <div class="cards">
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">CodeWithHarry</h3>
+                    <p class="card__description">Best Hindi channel for web development. Full stack, DSA, and projects.
+                        Sigma Web Dev Course is job-ready.</p>
+                    <a href="https://www.youtube.com/@CodeWithHarry" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">Apna College</h3>
+                    <p class="card__description">Popular Hindi channel covering DSA, web dev, and placement preparation.
+                    </p>
+                    <a href="https://www.youtube.com/@ApnaCollegeOfficial" target="_blank" class="card__link">Watch
+                        →</a>
+                </article>
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">Thapa Technical</h3>
+                    <p class="card__description">Deep dives into JavaScript, React, and modern web development in Hindi.
+                    </p>
+                    <a href="https://www.youtube.com/@ThapaTechnical" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">Hitesh Choudhary</h3>
+                    <p class="card__description">Hindi/English mix. Great for JavaScript, React, and career guidance.
+                    </p>
+                    <a href="https://www.youtube.com/@HiteshChoudharydotcom" target="_blank" class="card__link">Watch
+                        →</a>
+                </article>
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">Technical Sagar</h3>
+                    <p class="card__description">Motivational tech content with coding tutorials in Hindi.</p>
+                    <a href="https://www.youtube.com/@TechnicalSagar" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--hindi">
+                    <div class="card__icon">🇮🇳</div>
+                    <h3 class="card__title">CodeWithHarry Notes</h3>
+                    <p class="card__description">Free PDF notes for Sigma Web Dev Course. Perfect for revision.</p>
+                    <a href="https://www.codewithharry.com/notes/" target="_blank" class="card__link">Get Notes →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===== ENGLISH RESOURCES SECTION ===== -->
+        <section class="section section--alt" id="english">
+            <div class="section__header">
+                <h2 class="section__title">🇬🇧 English Resources</h2>
+                <p class="section__subtitle">Learn coding in English — best YouTube channels & websites</p>
+            </div>
+
+            <div class="cards">
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">freeCodeCamp</h3>
+                    <p class="card__description">Full courses on every programming topic. High-quality, project-based
+                        learning.</p>
+                    <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">Traversy Media</h3>
+                    <p class="card__description">Clear, concise tutorials on HTML, CSS, JavaScript, and frameworks like
+                        React.</p>
+                    <a href="https://www.youtube.com/@TraversyMedia" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">Web Dev Simplified</h3>
+                    <p class="card__description">JavaScript deep dives, clean code, and web development explained
+                        simply.</p>
+                    <a href="https://www.youtube.com/@WebDevSimplified" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">The Net Ninja</h3>
+                    <p class="card__description">Playlists on everything — HTML, CSS, JavaScript, React, Node, and more.
+                    </p>
+                    <a href="https://www.youtube.com/@NetNinja" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">Kevin Powell</h3>
+                    <p class="card__description">CSS expert — learn Flexbox, Grid, and responsive design in depth.</p>
+                    <a href="https://www.youtube.com/@KevinPowell" target="_blank" class="card__link">Watch →</a>
+                </article>
+
+                <article class="card card--english">
+                    <div class="card__icon">🇬🇧</div>
+                    <h3 class="card__title">MDN Web Docs</h3>
+                    <p class="card__description">Official documentation — the best reference for HTML, CSS, and
+                        JavaScript.</p>
+                    <a href="https://developer.mozilla.org" target="_blank" class="card__link">Read →</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ==========================================
+        CAREER PATHS SECTION — 15+ CAREERS
+        ========================================== -->
+        <section class="section" id="career">
+            <div class="section__header">
+                <h2 class="section__title">👨‍💻 15+ Career Paths</h2>
+                <p class="section__subtitle">Choose your path — each with roadmap, projects &amp; language resources</p>
+            </div>
+
+            <div class="career-grid">
+
+                <!-- 1. Frontend Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🎨</div>
+                    <h3 class="career-card__title">Frontend Developer</h3>
+                    <p class="career-card__description">Build beautiful UIs with HTML, CSS, JS, React.</p>
+                    <div class="career-card__skills">
+                        <span>HTML</span><span>CSS</span><span>JS</span><span>React</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📱 Portfolio</span>
+                        <span class="project-tag">🛒 E-Commerce UI</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 CodeWithHarry</span>
+                        <span class="channel-tag">🇬🇧 Traversy Media</span>
+                        <span class="channel-tag">🇺🇸 freeCodeCamp</span>
+                    </div>
+                </div>
+
+                <!-- 2. Backend Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">⚙️</div>
+                    <h3 class="career-card__title">Backend Developer</h3>
+                    <p class="career-card__description">Build APIs, servers, and databases with Node.js, Python, Java.
+                    </p>
+                    <div class="career-card__skills">
+                        <span>Node.js</span><span>Python</span><span>SQL</span><span>APIs</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🔗 REST API</span>
+                        <span class="project-tag">🗄️ Auth System</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Apna College</span>
+                        <span class="channel-tag">🇬🇧 The Net Ninja</span>
+                        <span class="channel-tag">🇺🇸 freeCodeCamp</span>
+                    </div>
+                </div>
+
+                <!-- 3. Full Stack Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🚀</div>
+                    <h3 class="career-card__title">Full Stack Developer</h3>
+                    <p class="career-card__description">Frontend + Backend = Complete web apps.</p>
+                    <div class="career-card__skills">
+                        <span>HTML</span><span>CSS</span><span>React</span><span>Node</span><span>MongoDB</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📝 Blog App</span>
+                        <span class="project-tag">🛒 Full E-Commerce</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 CodeWithHarry</span>
+                        <span class="channel-tag">🇬🇧 The Odin Project</span>
+                        <span class="channel-tag">🇺🇸 freeCodeCamp</span>
+                    </div>
+                </div>
+
+                <!-- 4. Data Scientist -->
+                <div class="career-card">
+                    <div class="career-card__icon">📊</div>
+                    <h3 class="career-card__title">Data Scientist</h3>
+                    <p class="career-card__description">Analyze data, build dashboards, derive insights.</p>
+                    <div class="career-card__skills">
+                        <span>Python</span><span>Pandas</span><span>SQL</span><span>Tableau</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📈 Sales Dashboard</span>
+                        <span class="project-tag">🧠 ML Model</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 CampusX</span>
+                        <span class="channel-tag">🇬🇧 DataCamp</span>
+                        <span class="channel-tag">🇺🇸 Sentdex</span>
+                    </div>
+                </div>
+
+                <!-- 5. AI/ML Engineer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🤖</div>
+                    <h3 class="career-card__title">AI/ML Engineer</h3>
+                    <p class="career-card__description">Build intelligent systems with Python, TensorFlow, LLMs.</p>
+                    <div class="career-card__skills">
+                        <span>Python</span><span>TensorFlow</span><span>PyTorch</span><span>LLMs</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🖼️ Image Classifier</span>
+                        <span class="project-tag">💬 Chatbot</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Krish Naik</span>
+                        <span class="channel-tag">🇬🇧 Andrew Ng</span>
+                        <span class="channel-tag">🇺🇸 3Blue1Brown</span>
+                    </div>
+                </div>
+
+                <!-- 6. Cybersecurity Specialist -->
+                <div class="career-card">
+                    <div class="career-card__icon">🔒</div>
+                    <h3 class="career-card__title">Cybersecurity</h3>
+                    <p class="career-card__description">Protect systems from threats, ethical hacking.</p>
+                    <div class="career-card__skills">
+                        <span>Network Security</span><span>Linux</span><span>Kali</span><span>Python</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🛡️ Firewall Setup</span>
+                        <span class="project-tag">🔍 Vulnerability Scan</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Technical Sagar</span>
+                        <span class="channel-tag">🇬🇧 NetworkChuck</span>
+                        <span class="channel-tag">🇺🇸 John Hammond</span>
+                    </div>
+                </div>
+
+                <!-- 7. DevOps Engineer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🔄</div>
+                    <h3 class="career-card__title">DevOps Engineer</h3>
+                    <p class="career-card__description">CI/CD, cloud, automation, Kubernetes.</p>
+                    <div class="career-card__skills">
+                        <span>Docker</span><span>Kubernetes</span><span>AWS</span><span>Jenkins</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">☁️ Cloud Deployment</span>
+                        <span class="project-tag">📦 CI/CD Pipeline</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Abhishek.Veeramalla</span>
+                        <span class="channel-tag">🇬🇧 TechWorld with Nana</span>
+                        <span class="channel-tag">🇺🇸 DevOps Toolkit</span>
+                    </div>
+                </div>
+
+                <!-- 8. Mobile App Developer (Android) -->
+                <div class="career-card">
+                    <div class="career-card__icon">📱</div>
+                    <h3 class="career-card__title">Android Developer</h3>
+                    <p class="career-card__description">Build native Android apps with Kotlin, Jetpack Compose.</p>
+                    <div class="career-card__skills">
+                        <span>Kotlin</span><span>Jetpack</span><span>Firebase</span><span>XML</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📝 Notes App</span>
+                        <span class="project-tag">📱 Fitness Tracker</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Anuj Bhaiya</span>
+                        <span class="channel-tag">🇬🇧 Philipp Lackner</span>
+                        <span class="channel-tag">🇺🇸 Google Dev</span>
+                    </div>
+                </div>
+
+                <!-- 9. iOS Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🍏</div>
+                    <h3 class="career-card__title">iOS Developer</h3>
+                    <p class="career-card__description">Build iOS apps with Swift, SwiftUI.</p>
+                    <div class="career-card__skills">
+                        <span>Swift</span><span>SwiftUI</span><span>UIKit</span><span>Xcode</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🌤️ Weather App</span>
+                        <span class="project-tag">📲 To-Do iOS</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 CodeWithChris Hindi</span>
+                        <span class="channel-tag">🇬🇧 Paul Hudson</span>
+                        <span class="channel-tag">🇺🇸 Sean Allen</span>
+                    </div>
+                </div>
+
+                <!-- 10. Game Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🎮</div>
+                    <h3 class="career-card__title">Game Developer</h3>
+                    <p class="career-card__description">Create 2D/3D games with Unity, C#, Unreal.</p>
+                    <div class="career-card__skills">
+                        <span>C#</span><span>Unity</span><span>Unreal</span><span>Blender</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🕹️ 2D Platformer</span>
+                        <span class="project-tag">🎯 FPS Game</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 GameDev Hindi</span>
+                        <span class="channel-tag">🇬🇧 Brackeys</span>
+                        <span class="channel-tag">🇺🇸 Unity Official</span>
+                    </div>
+                </div>
+
+                <!-- 11. Cloud Architect -->
+                <div class="career-card">
+                    <div class="career-card__icon">☁️</div>
+                    <h3 class="career-card__title">Cloud Architect</h3>
+                    <p class="career-card__description">Design cloud infrastructure on AWS, Azure, GCP.</p>
+                    <div class="career-card__skills">
+                        <span>AWS</span><span>Azure</span><span>GCP</span><span>Terraform</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🏗️ VPC Design</span>
+                        <span class="project-tag">☁️ Serverless App</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 AWS Hindi</span>
+                        <span class="channel-tag">🇬🇧 Stephane Maarek</span>
+                        <span class="channel-tag">🇺🇸 AWS Official</span>
+                    </div>
+                </div>
+
+                <!-- 12. UI/UX Designer -->
+                <div class="career-card">
+                    <div class="career-card__icon">🎯</div>
+                    <h3 class="career-card__title">UI/UX Designer</h3>
+                    <p class="career-card__description">Design user-friendly interfaces with Figma, Adobe XD.</p>
+                    <div class="career-card__skills">
+                        <span>Figma</span><span>Adobe XD</span><span>Prototyping</span><span>Wireframing</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📱 App Mockup</span>
+                        <span class="project-tag">🌐 Website Redesign</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Graphic Design Hindi</span>
+                        <span class="channel-tag">🇬🇧 The Futur</span>
+                        <span class="channel-tag">🇺🇸 DesignCourse</span>
+                    </div>
+                </div>
+
+                <!-- 13. Blockchain Developer -->
+                <div class="career-card">
+                    <div class="career-card__icon">⛓️</div>
+                    <h3 class="career-card__title">Blockchain Developer</h3>
+                    <p class="career-card__description">Build dApps, smart contracts with Solidity, Ethereum.</p>
+                    <div class="career-card__skills">
+                        <span>Solidity</span><span>Ethereum</span><span>Web3.js</span><span>Hardhat</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">💰 Crypto Wallet</span>
+                        <span class="project-tag">📜 Smart Contract</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Blockchain Hindi</span>
+                        <span class="channel-tag">🇬🇧 DApp University</span>
+                        <span class="channel-tag">🇺🇸 EatTheBlocks</span>
+                    </div>
+                </div>
+
+                <!-- 14. QA / Tester -->
+                <div class="career-card">
+                    <div class="career-card__icon">🧪</div>
+                    <h3 class="career-card__title">QA / Test Engineer</h3>
+                    <p class="career-card__description">Automated testing, Selenium, CI/CD integration.</p>
+                    <div class="career-card__skills">
+                        <span>Selenium</span><span>Python</span><span>Cypress</span><span>Jest</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🤖 Test Automation</span>
+                        <span class="project-tag">🔧 Bug Tracking</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 QA Hindi</span>
+                        <span class="channel-tag">🇬🇧 Test Automation</span>
+                        <span class="channel-tag">🇺🇸 Selenium Official</span>
+                    </div>
+                </div>
+
+                <!-- 15. Data Analyst -->
+                <div class="career-card">
+                    <div class="career-card__icon">📉</div>
+                    <h3 class="career-card__title">Data Analyst</h3>
+                    <p class="career-card__description">Excel, SQL, Python, Power BI, Tableau.</p>
+                    <div class="career-card__skills">
+                        <span>SQL</span><span>Python</span><span>Excel</span><span>Power BI</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">📊 Sales Report</span>
+                        <span class="project-tag">📈 KPI Dashboard</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Data Science Hindi</span>
+                        <span class="channel-tag">🇬🇧 Luke Barousse</span>
+                        <span class="channel-tag">🇺🇸 Alex the Analyst</span>
+                    </div>
+                </div>
+
+                <!-- 16. Machine Learning Ops (MLOps) -->
+                <div class="career-card">
+                    <div class="career-card__icon">⚡</div>
+                    <h3 class="career-card__title">MLOps Engineer</h3>
+                    <p class="career-card__description">Deploy and monitor ML models in production.</p>
+                    <div class="career-card__skills">
+                        <span>Docker</span><span>Kubernetes</span><span>MLflow</span><span>AWS</span>
+                    </div>
+                    <div class="career-card__projects">
+                        <span class="project-tag">🧠 Model Deployment</span>
+                        <span class="project-tag">📡 Monitoring Pipeline</span>
+                    </div>
+                    <div class="career-card__channels">
+                        <span class="channel-tag">🇮🇳 Krish Naik</span>
+                        <span class="channel-tag">🇬🇧 MLOps Community</span>
+                        <span class="channel-tag">🇺🇸 DataTalks</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== PROJECT IDEAS SECTION ===== -->
+        <section class="section section--alt" id="projects">
+            <div class="section__header">
+                <h2 class="section__title">💡 Project Ideas</h2>
+                <p class="section__subtitle">Build these to master web development</p>
+            </div>
+
+            <div class="cards">
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--beginner">🌟 Beginner</div>
+                    <h3 class="card__title">Personal Portfolio</h3>
+                    <p class="card__description">A personal portfolio to showcase your skills and projects. Practice
+                        HTML, CSS, and responsive design.</p>
+                    <div class="card__tech">HTML · CSS · JS</div>
+                </article>
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--beginner">🌟 Beginner</div>
+                    <h3 class="card__title">To-Do List App</h3>
+                    <p class="card__description">Add, delete, and mark tasks as complete. Practice JavaScript DOM
+                        manipulation and local storage.</p>
+                    <div class="card__tech">HTML · CSS · JS</div>
+                </article>
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--intermediate">🔥 Intermediate</div>
+                    <h3 class="card__title">Weather App</h3>
+                    <p class="card__description">Fetch weather data from an API and display it beautifully. Practice API
+                        calls and async JavaScript.</p>
+                    <div class="card__tech">HTML · CSS · JS · API</div>
+                </article>
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--intermediate">🔥 Intermediate</div>
+                    <h3 class="card__title">Recipe Finder</h3>
+                    <p class="card__description">Search recipes by ingredient or name. Practice API integration, search
+                        functionality, and dynamic UI.</p>
+                    <div class="card__tech">HTML · CSS · JS · API</div>
+                </article>
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--advanced">💎 Advanced</div>
+                    <h3 class="card__title">E-Commerce Site</h3>
+                    <p class="card__description">Build a complete online store with cart, checkout, and product
+                        filtering using React or vanilla JS.</p>
+                    <div class="card__tech">React · Node · MongoDB</div>
+                </article>
+
+                <article class="card card--project">
+                    <div class="card__badge card__badge--advanced">💎 Advanced</div>
+                    <h3 class="card__title">Blog Platform</h3>
+                    <p class="card__description">Create, edit, and delete blog posts. Practice CRUD operations and user
+                        authentication.</p>
+                    <div class="card__tech">React · Node · Express · MongoDB</div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===== TOOLS SECTION ===== -->
+        <section class="section" id="tools">
+            <div class="section__header">
+                <h2 class="section__title">🛠️ Essential Tools</h2>
+                <p class="section__subtitle">Tools every developer should know</p>
+            </div>
+
+            <div class="tools-grid">
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">💻</div>
+                    <h3 class="tool-card__title">VS Code</h3>
+                    <p class="tool-card__description">The best code editor. Free, lightweight, and packed with
+                        extensions.</p>
+                    <a href="https://code.visualstudio.com" target="_blank" class="tool-card__link">Download →</a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">🔧</div>
+                    <h3 class="tool-card__title">Git</h3>
+                    <p class="tool-card__description">Version control for tracking code changes. Essential for
+                        collaboration.</p>
+                    <a href="https://git-scm.com" target="_blank" class="tool-card__link">Download →</a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">🌐</div>
+                    <h3 class="tool-card__title">Chrome DevTools</h3>
+                    <p class="tool-card__description">Debug, inspect, and test your websites directly in the browser.
+                    </p>
+                    <a href="https://developer.chrome.com/docs/devtools/" target="_blank" class="tool-card__link">Learn
+                        →</a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">📦</div>
+                    <h3 class="tool-card__title">GitHub</h3>
+                    <p class="tool-card__description">Host your code, collaborate with others, and build your portfolio.
+                    </p>
+                    <a href="https://github.com" target="_blank" class="tool-card__link">Join →</a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">🎨</div>
+                    <h3 class="tool-card__title">Figma</h3>
+                    <p class="tool-card__description">Design UI/UX mockups before building. Great for planning your
+                        projects.</p>
+                    <a href="https://www.figma.com" target="_blank" class="tool-card__link">Try →</a>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-card__icon">📱</div>
+                    <h3 class="tool-card__title">CodePen</h3>
+                    <p class="tool-card__description">Quickly test and share HTML, CSS, and JavaScript snippets online.
+                    </p>
+                    <a href="https://codepen.io" target="_blank" class="tool-card__link">Explore →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== BLOG SECTION ===== -->
+        <section class="section section--alt" id="blog">
+            <div class="section__header">
+                <h2 class="section__title">📖 Learning Blog</h2>
+                <p class="section__subtitle">Tips, motivation, and advice for your coding journey</p>
+            </div>
+
+            <div class="blog-grid">
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #1</div>
+                    <h3 class="blog-card__title">Start with "Why"</h3>
+                    <p class="blog-card__content">Understand why you want to learn coding. Whether it's building apps,
+                        getting a job, or creating something meaningful — keep that purpose as your motivation.</p>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #2</div>
+                    <h3 class="blog-card__title">Code Daily</h3>
+                    <p class="blog-card__content">Even 30 minutes a day is better than 5 hours once a week. Consistency
+                        builds momentum and deepens your understanding.</p>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #3</div>
+                    <h3 class="blog-card__title">Build Projects</h3>
+                    <p class="blog-card__content">Don't just follow tutorials — build your own projects. Start small,
+                        then gradually increase complexity. Each project teaches you something new.</p>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #4</div>
+                    <h3 class="blog-card__title">Embrace Errors</h3>
+                    <p class="blog-card__content">Every "Uncaught ReferenceError" is a learning opportunity. Read the
+                        error message, understand it, and fix it. That's how real developers grow.</p>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #5</div>
+                    <h3 class="blog-card__title">Join Communities</h3>
+                    <p class="blog-card__content">Connect with other learners on LinkedIn, GitHub, or Discord. You'll
+                        learn faster and stay motivated when you're part of a community.</p>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-card__date">💡 Tip #6</div>
+                    <h3 class="blog-card__title">Don't Compare</h3>
+                    <p class="blog-card__content">Your journey is unique. Focus on your own progress, not someone
+                        else's. Small steps every day will take you far.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ==========================================
+        FOOTER
+        ========================================== -->
+        <footer class="footer">
+            <div class="footer__container">
+                <div class="footer__box">
+                    <h2>🚀 Learn<span>ToCode</span></h2>
+                    <p>Your complete resource hub for learning web development. Made with ❤️ for beginners.</p>
+                    <div class="footer__social">
+                        <a href="https://github.com/zjoon">GitHub</a>
+                        <a href="https://www.linkedin.com/in/zainab-chand-bbab39330/">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer__box">
+                    <h2>Quick Links</h2>
+                    <ul class="footer__links">
+                        <li><a href="#roadmap">Roadmap</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#hindi">Hindi</a></li>
+                        <li><a href="#english">English</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                    </ul>
+                </div>
+                <div class="footer__box">
+                    <h2>Contact</h2>
+                    <p>📧 zian.devloper@gmail.com</p>
+                    <p>📞+92 370 6106532</p>
+                    <p>📍 Gujranwala, Pakistan</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 LearnToCode — Made with ❤️ for beginners</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+
+</body>
+
+</html>
