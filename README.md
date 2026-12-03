@@ -1,47 +1,48 @@
-🚀 LearnToCode
-Complete beginner resource hub for tech careers
+## 🗺️ 2027 Roadmap — Beginner to Future-Ready Developer
 
-📌 What's This?
-A simple website that helps beginners:
+> **Rule:** Har step ke baad ek chhota project banayein. Bina project ke aage na barhein.
 
-Explore 15+ tech careers
+### 📅 Month 1–2: Web Fundamentals
+- **HTML5** — Structure, semantic tags, forms
+- **CSS3** — Flexbox, Grid, responsive design
+- **TypeScript Basics** — Types, interfaces (JavaScript se pehle TypeScript seekhna 2027 ka trend hai [citation:5])
+- **Project:** Personal Portfolio (responsive)
 
-Follow a step-by-step roadmap
+### 📅 Month 3–4: JavaScript + Modern Frontend
+- **JavaScript (ES6+)** — DOM, events, async/await, fetch API
+- **Git + GitHub** — Version control, portfolio hosting
+- **Tailwind CSS** — Utility-first styling
+- **Vite** — Fast build tool
+- **Project:** To-Do App ya Weather App (API ke saath)
 
-Find free resources in Hindi & English
+### 📅 Month 5–6: React + Next.js
+- **React** — Components, hooks, state management
+- **Next.js** — App Router, SSR/SSG, routing
+- **Project:** E-commerce UI ya Blog Platform (frontend only)
 
-Build projects and use tools
+### 📅 Month 7: AI Integration (2027 Ka Core Skill)
+- **AI Coding Tools** — Cursor, Claude, GitHub Copilot
+- **OpenAI API / Gemini API** — Basic integration
+- **Prompt Engineering** — AI se sahi code generate karna
+- **Project:** AI Chatbot ya AI-powered Search (simple RAG) [citation:3][citation:8]
 
-🎯 Careers
-Frontend · Backend · Full Stack · Data Science · AI/ML · Cybersecurity · DevOps · Android · iOS · Game Dev · Cloud · UI/UX · Blockchain · QA · Data Analyst · MLOps
+### 📅 Month 8–9: Backend + Database
+- **Node.js + Express** — REST APIs, middleware, authentication
+- **PostgreSQL / MongoDB** — CRUD operations
+- **Project:** Full-stack Blog App (auth ke saath)
 
-🗺️ Roadmap
-text
-HTML → CSS → JavaScript → Projects → Git/GitHub → Full Stack
-📚 Resources
-Hindi: CodeWithHarry · Apna College · Thapa Technical
-English: freeCodeCamp · Traversy Media · The Net Ninja
-Platforms: MDN · W3Schools · The Odin Project
+### 📅 Month 10–12: Production + Portfolio
+- **Docker Basics** — Containerization
+- **Deployment** — Vercel (frontend), Render (backend)
+- **System Design Basics** — How APIs, databases, and frontends connect
+- **3 Major Projects** — Live + GitHub repo ke saath
+- **Interview Prep** — DSA basics + behavioral questions
 
-🛠️ Tools
-VS Code · Git · GitHub · DevTools · Figma · CodePen
+---
 
-📁 Files
-text
-index.html  → Main page
-style.css   → Styles
-script.js   → JavaScript
-🚀 Quick Start
-Download all files
+### ⚡ 2027 Rules (Yaad Rakhein)
 
-Open index.html in browser
-
-Start learning!
-
-📧 Contact
-Email: zian.devloper@gmail.com
-GitHub: @zjoon
-Location: Gujranwala, Pakistan
-
-
-Made with ❤️ for beginners
+1. **AI ko boss na banayein** — AI code likhta hai, lekin aapko samajhna hai ke kya likha hai. Blindly accept na karein [citation:7].
+2. **Har hafte kuch ship karein** — Chhota project ho ya bara, GitHub par push karein.
+3. **Fundamentals strong rakhein** — HTML/CSS/JavaScript ke bina AI tools bekaar hain.
+4. **Portfolio live rakhein** — Recruiters code dekhte hain, sirf certificate nahi.
