@@ -687,7 +687,7 @@
             </div>
         </section>
 
-        <!-- ===== FEEDBACK SECTION (NEW) ===== -->
+        <!-- ===== FEEDBACK SECTION (FIXED - NO RELOAD) ===== -->
         <section class="section section--alt" id="feedback">
             <div class="section__header">
                 <h2 class="section__title">📬 Feedback & Career Help</h2>
@@ -697,8 +697,10 @@
             <div style="max-width: 600px; margin: 0 auto; background: rgba(255,255,255,0.05); padding: 40px; border-radius: 16px; border: 1px solid rgba(0,255,65,0.2);">
                 <form action="https://formsubmit.co/zian.devloper@gmail.com" method="POST" style="display: flex; flex-direction: column; gap: 16px;">
                     
+                    <!-- ✅ AJAX fix ke liye -->
                     <input type="hidden" name="_subject" value="LearnToCode 2027 - New Feedback">
                     <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
                     
                     <div>
                         <label style="display: block; margin-bottom: 8px; color: #e0e0e0; font-weight: 600;">Your Name</label>
